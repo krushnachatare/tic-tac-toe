@@ -17,7 +17,7 @@ This project implements the classic Tic-Tac-Toe game for two players. Players ta
 ## Technologies Used
 
 - C++
-- Standard Template Library (iostream)
+- C++ Standard Library
 
 ## How to Run
 
@@ -30,7 +30,7 @@ git clone https://github.com/krushnachatare/tic-tac-toe
 **2. Navigate to the project directory**
 
 ```bash
-cd Tic-Tac-Toe
+cd tic-tac-toe
 ```
 
 **3. Compile the program**
