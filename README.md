@@ -24,7 +24,7 @@ This project implements the classic Tic-Tac-Toe game for two players. Players ta
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/krushnachatare/tic-tac-toe
 ```
 
 **2. Navigate to the project directory**
@@ -36,7 +36,7 @@ cd Tic-Tac-Toe
 **3. Compile the program**
 
 ```bash
-g++ -std=c++17 -Wall -Wextra -Wpedantic main.cpp -o game
+g++ game.cpp -o game
 ```
 
 **4. Run the game**
